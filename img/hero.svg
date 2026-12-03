@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" width="560" height="480" role="img" aria-label="Edificio con herramientas">
+<rect width="560" height="480" rx="20" fill="#0f2d6e"/>
+<circle cx="440" cy="110" r="60" fill="#f7941d" opacity=".18"/>
+<rect x="150" y="90" width="200" height="330" rx="6" fill="#1b4597"/>
+<rect x="350" y="190" width="110" height="230" rx="6" fill="#3a9fe6"/>
+<g fill="#f7941d" opacity=".9">
+<rect x="175" y="120" width="34" height="34" rx="3"/><rect x="233" y="120" width="34" height="34" rx="3" opacity=".35"/><rect x="291" y="120" width="34" height="34" rx="3"/>
+<rect x="175" y="180" width="34" height="34" rx="3" opacity=".35"/><rect x="233" y="180" width="34" height="34" rx="3"/><rect x="291" y="180" width="34" height="34" rx="3" opacity=".35"/>
+<rect x="175" y="240" width="34" height="34" rx="3"/><rect x="233" y="240" width="34" height="34" rx="3" opacity=".35"/><rect x="291" y="240" width="34" height="34" rx="3"/>
+<rect x="175" y="300" width="34" height="34" rx="3" opacity=".35"/><rect x="233" y="300" width="34" height="34" rx="3"/><rect x="291" y="300" width="34" height="34" rx="3" opacity=".35"/>
+<rect x="372" y="215" width="28" height="28" rx="3" opacity=".35"/><rect x="412" y="215" width="28" height="28" rx="3"/>
+<rect x="372" y="265" width="28" height="28" rx="3"/><rect x="412" y="265" width="28" height="28" rx="3" opacity=".35"/>
+<rect x="372" y="315" width="28" height="28" rx="3" opacity=".35"/><rect x="412" y="315" width="28" height="28" rx="3"/>
+</g>
+<rect x="225" y="360" width="50" height="60" rx="3" fill="#0a1f4d"/>
+<rect x="40" y="420" width="480" height="8" rx="4" fill="#f7941d"/>
+<g transform="translate(60 250)" stroke="#e6eef6" stroke-width="10" stroke-linecap="round" fill="none"><path d="M10 120 70 60"/><path d="M60 40a24 24 0 1 0 30 30l-14-6-10-10Z" fill="#e6eef6" stroke-width="4"/></g>
+<g transform="translate(470 360)"><rect x="-18" y="-60" width="36" height="22" rx="4" fill="#e6eef6"/><rect x="-4" y="-40" width="8" height="70" rx="3" fill="#e6eef6"/></g>
+</svg>
